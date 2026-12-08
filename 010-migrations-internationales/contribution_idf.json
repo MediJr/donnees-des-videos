@@ -1,0 +1,38 @@
+{
+  "source": "Insee Analyses Île-de-France n° 160, « Les actifs immigrés en Île-de-France : leurs métiers, diplômes et origines », 27/10/2022, figure 2",
+  "url": "https://www.insee.fr/fr/statistiques/6546101",
+  "donnees": "Insee, recensement de la population 2018, actifs de 15 à 64 ans en emploi, au lieu de travail",
+  "lu_le": "2026-12-03",
+  "verifie": "2026-12-03 : classeur de la figure 2 archivé dans brut/2026-12-03/if_ina_160.xlsx ; les huit valeurs correspondent à sa colonne E.",
+  "part_immigres_tous_emplois_pct": 22.1,
+  "metiers": [
+    {
+      "metier": "Aides à domicile, aides ménagères, employés de maison",
+      "part_pct": 61.4
+    },
+    {
+      "metier": "Ouvriers non qualifiés du gros œuvre du BTP",
+      "part_pct": 60.8
+    },
+    {
+      "metier": "Ouvriers qualifiés du gros œuvre du bâtiment",
+      "part_pct": 60.7
+    },
+    {
+      "metier": "Cuisiniers",
+      "part_pct": 50.0
+    },
+    {
+      "metier": "Agents de gardiennage et de sécurité",
+      "part_pct": 47.3
+    },
+    {
+      "metier": "Agents d'entretien",
+      "part_pct": 45.8
+    },
+    {
+      "metier": "Assistantes maternelles",
+      "part_pct": 43.6
+    }
+  ]
+}

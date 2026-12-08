@@ -1,0 +1,426 @@
+{
+ "source": "NCES, Digest of Education Statistics 2022, table 325.35 (bachelor's degrees, computer and information sciences)",
+ "url": "https://nces.ed.gov/programs/digest/d22/tables/dt22_325.35.asp",
+ "serie": [
+  {
+   "annee_universitaire": "1964-65",
+   "annee": 1965,
+   "total": 87,
+   "femmes": 4,
+   "part_femmes": 4.6
+  },
+  {
+   "annee_universitaire": "1965-66",
+   "annee": 1966,
+   "total": 89,
+   "femmes": 13,
+   "part_femmes": 14.6
+  },
+  {
+   "annee_universitaire": "1966-67",
+   "annee": 1967,
+   "total": 222,
+   "femmes": 24,
+   "part_femmes": 10.8
+  },
+  {
+   "annee_universitaire": "1967-68",
+   "annee": 1968,
+   "total": 459,
+   "femmes": 55,
+   "part_femmes": 12.0
+  },
+  {
+   "annee_universitaire": "1968-69",
+   "annee": 1969,
+   "total": 933,
+   "femmes": 121,
+   "part_femmes": 13.0
+  },
+  {
+   "annee_universitaire": "1969-70",
+   "annee": 1970,
+   "total": 1544,
+   "femmes": 199,
+   "part_femmes": 12.9
+  },
+  {
+   "annee_universitaire": "1970-71",
+   "annee": 1971,
+   "total": 2388,
+   "femmes": 324,
+   "part_femmes": 13.6
+  },
+  {
+   "annee_universitaire": "1971-72",
+   "annee": 1972,
+   "total": 3402,
+   "femmes": 461,
+   "part_femmes": 13.6
+  },
+  {
+   "annee_universitaire": "1972-73",
+   "annee": 1973,
+   "total": 4304,
+   "femmes": 640,
+   "part_femmes": 14.9
+  },
+  {
+   "annee_universitaire": "1973-74",
+   "annee": 1974,
+   "total": 4756,
+   "femmes": 780,
+   "part_femmes": 16.4
+  },
+  {
+   "annee_universitaire": "1974-75",
+   "annee": 1975,
+   "total": 5033,
+   "femmes": 953,
+   "part_femmes": 18.9
+  },
+  {
+   "annee_universitaire": "1975-76",
+   "annee": 1976,
+   "total": 5652,
+   "femmes": 1118,
+   "part_femmes": 19.8
+  },
+  {
+   "annee_universitaire": "1976-77",
+   "annee": 1977,
+   "total": 6407,
+   "femmes": 1531,
+   "part_femmes": 23.9
+  },
+  {
+   "annee_universitaire": "1977-78",
+   "annee": 1978,
+   "total": 7201,
+   "femmes": 1852,
+   "part_femmes": 25.7
+  },
+  {
+   "annee_universitaire": "1978-79",
+   "annee": 1979,
+   "total": 8719,
+   "femmes": 2447,
+   "part_femmes": 28.1
+  },
+  {
+   "annee_universitaire": "1979-80",
+   "annee": 1980,
+   "total": 11154,
+   "femmes": 3372,
+   "part_femmes": 30.2
+  },
+  {
+   "annee_universitaire": "1980-81",
+   "annee": 1981,
+   "total": 15121,
+   "femmes": 4919,
+   "part_femmes": 32.5
+  },
+  {
+   "annee_universitaire": "1981-82",
+   "annee": 1982,
+   "total": 20267,
+   "femmes": 7049,
+   "part_femmes": 34.8
+  },
+  {
+   "annee_universitaire": "1982-83",
+   "annee": 1983,
+   "total": 24565,
+   "femmes": 8924,
+   "part_femmes": 36.3
+  },
+  {
+   "annee_universitaire": "1983-84",
+   "annee": 1984,
+   "total": 32439,
+   "femmes": 12023,
+   "part_femmes": 37.1
+  },
+  {
+   "annee_universitaire": "1984-85",
+   "annee": 1985,
+   "total": 39121,
+   "femmes": 14384,
+   "part_femmes": 36.8
+  },
+  {
+   "annee_universitaire": "1985-86",
+   "annee": 1986,
+   "total": 42337,
+   "femmes": 15129,
+   "part_femmes": 35.7
+  },
+  {
+   "annee_universitaire": "1986-87",
+   "annee": 1987,
+   "total": 39767,
+   "femmes": 13805,
+   "part_femmes": 34.7
+  },
+  {
+   "annee_universitaire": "1987-88",
+   "annee": 1988,
+   "total": 34651,
+   "femmes": 11237,
+   "part_femmes": 32.4
+  },
+  {
+   "annee_universitaire": "1988-89",
+   "annee": 1989,
+   "total": 30560,
+   "femmes": 9417,
+   "part_femmes": 30.8
+  },
+  {
+   "annee_universitaire": "1989-90",
+   "annee": 1990,
+   "total": 27347,
+   "femmes": 8188,
+   "part_femmes": 29.9
+  },
+  {
+   "annee_universitaire": "1990-91",
+   "annee": 1991,
+   "total": 25159,
+   "femmes": 7388,
+   "part_femmes": 29.4
+  },
+  {
+   "annee_universitaire": "1991-92",
+   "annee": 1992,
+   "total": 24821,
+   "femmes": 7136,
+   "part_femmes": 28.7
+  },
+  {
+   "annee_universitaire": "1992-93",
+   "annee": 1993,
+   "total": 24519,
+   "femmes": 6913,
+   "part_femmes": 28.2
+  },
+  {
+   "annee_universitaire": "1993-94",
+   "annee": 1994,
+   "total": 24527,
+   "femmes": 6999,
+   "part_femmes": 28.5
+  },
+  {
+   "annee_universitaire": "1994-95",
+   "annee": 1995,
+   "total": 24737,
+   "femmes": 7053,
+   "part_femmes": 28.5
+  },
+  {
+   "annee_universitaire": "1995-96",
+   "annee": 1996,
+   "total": 24506,
+   "femmes": 6749,
+   "part_femmes": 27.5
+  },
+  {
+   "annee_universitaire": "1996-97",
+   "annee": 1997,
+   "total": 25422,
+   "femmes": 6895,
+   "part_femmes": 27.1
+  },
+  {
+   "annee_universitaire": "1997-98",
+   "annee": 1998,
+   "total": 27829,
+   "femmes": 7457,
+   "part_femmes": 26.8
+  },
+  {
+   "annee_universitaire": "1998-99",
+   "annee": 1999,
+   "total": 30552,
+   "femmes": 8263,
+   "part_femmes": 27.0
+  },
+  {
+   "annee_universitaire": "1999-20",
+   "annee": 2000,
+   "total": 37788,
+   "femmes": 10603,
+   "part_femmes": 28.1
+  },
+  {
+   "annee_universitaire": "2000-01",
+   "annee": 2001,
+   "total": 44142,
+   "femmes": 12219,
+   "part_femmes": 27.7
+  },
+  {
+   "annee_universitaire": "2001-02",
+   "annee": 2002,
+   "total": 50365,
+   "femmes": 13903,
+   "part_femmes": 27.6
+  },
+  {
+   "annee_universitaire": "2002-03",
+   "annee": 2003,
+   "total": 57433,
+   "femmes": 15483,
+   "part_femmes": 27.0
+  },
+  {
+   "annee_universitaire": "2003-04",
+   "annee": 2004,
+   "total": 59488,
+   "femmes": 14903,
+   "part_femmes": 25.1
+  },
+  {
+   "annee_universitaire": "2004-05",
+   "annee": 2005,
+   "total": 54111,
+   "femmes": 11986,
+   "part_femmes": 22.2
+  },
+  {
+   "annee_universitaire": "2005-06",
+   "annee": 2006,
+   "total": 47702,
+   "femmes": 9797,
+   "part_femmes": 20.5
+  },
+  {
+   "annee_universitaire": "2006-07",
+   "annee": 2007,
+   "total": 42164,
+   "femmes": 7826,
+   "part_femmes": 18.6
+  },
+  {
+   "annee_universitaire": "2007-08",
+   "annee": 2008,
+   "total": 38523,
+   "femmes": 6792,
+   "part_femmes": 17.6
+  },
+  {
+   "annee_universitaire": "2008-09",
+   "annee": 2009,
+   "total": 37992,
+   "femmes": 6779,
+   "part_femmes": 17.8
+  },
+  {
+   "annee_universitaire": "2009-10",
+   "annee": 2010,
+   "total": 39593,
+   "femmes": 7179,
+   "part_femmes": 18.1
+  },
+  {
+   "annee_universitaire": "2010-11",
+   "annee": 2011,
+   "total": 43066,
+   "femmes": 7589,
+   "part_femmes": 17.6
+  },
+  {
+   "annee_universitaire": "2011-12",
+   "annee": 2012,
+   "total": 47406,
+   "femmes": 8610,
+   "part_femmes": 18.2
+  },
+  {
+   "annee_universitaire": "2012-13",
+   "annee": 2013,
+   "total": 50961,
+   "femmes": 9087,
+   "part_femmes": 17.8
+  },
+  {
+   "annee_universitaire": "2013-14",
+   "annee": 2014,
+   "total": 55271,
+   "femmes": 9951,
+   "part_femmes": 18.0
+  },
+  {
+   "annee_universitaire": "2014-15",
+   "annee": 2015,
+   "total": 59586,
+   "femmes": 10742,
+   "part_femmes": 18.0
+  },
+  {
+   "annee_universitaire": "2015-16",
+   "annee": 2016,
+   "total": 64402,
+   "femmes": 12072,
+   "part_femmes": 18.7
+  },
+  {
+   "annee_universitaire": "2016-17",
+   "annee": 2017,
+   "total": 71416,
+   "femmes": 13653,
+   "part_femmes": 19.1
+  },
+  {
+   "annee_universitaire": "2017-18",
+   "annee": 2018,
+   "total": 79597,
+   "femmes": 15894,
+   "part_femmes": 20.0
+  },
+  {
+   "annee_universitaire": "2018-19",
+   "annee": 2019,
+   "total": 88638,
+   "femmes": 18316,
+   "part_femmes": 20.7
+  },
+  {
+   "annee_universitaire": "2019-20",
+   "annee": 2020,
+   "total": 97054,
+   "femmes": 20717,
+   "part_femmes": 21.3
+  },
+  {
+   "annee_universitaire": "2020-21",
+   "annee": 2021,
+   "total": 104874,
+   "femmes": 22953,
+   "part_femmes": 21.9
+  }
+ ],
+ "premiere": {
+  "annee_universitaire": "1964-65",
+  "annee": 1965,
+  "total": 87,
+  "femmes": 4,
+  "part_femmes": 4.6
+ },
+ "pic": {
+  "annee_universitaire": "1983-84",
+  "annee": 1984,
+  "total": 32439,
+  "femmes": 12023,
+  "part_femmes": 37.1
+ },
+ "derniere": {
+  "annee_universitaire": "2020-21",
+  "annee": 2021,
+  "total": 104874,
+  "femmes": 22953,
+  "part_femmes": 21.9
+ }
+}

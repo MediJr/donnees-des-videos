@@ -1,0 +1,50 @@
+[
+  {
+    "annee": 1990,
+    "migrants": 153916063,
+    "population": 5327803110,
+    "part_pct": 2.8889
+  },
+  {
+    "annee": 1995,
+    "migrants": 163176002,
+    "population": 5758878982,
+    "part_pct": 2.8335
+  },
+  {
+    "annee": 2000,
+    "migrants": 174566152,
+    "population": 6171702993,
+    "part_pct": 2.8285
+  },
+  {
+    "annee": 2005,
+    "migrants": 192788721,
+    "population": 6586970132,
+    "part_pct": 2.9268
+  },
+  {
+    "annee": 2010,
+    "migrants": 221020392,
+    "population": 7021732148,
+    "part_pct": 3.1477
+  },
+  {
+    "annee": 2015,
+    "migrants": 250042020,
+    "population": 7470491872,
+    "part_pct": 3.3471
+  },
+  {
+    "annee": 2020,
+    "migrants": 275284032,
+    "population": 7887001292,
+    "part_pct": 3.4904
+  },
+  {
+    "annee": 2024,
+    "migrants": 304021813,
+    "population": 8161972572,
+    "part_pct": 3.7249
+  }
+]
