@@ -1,0 +1,4 @@
+expression DataFolder = "C:\chemin\vers\020-maman-j-ai-rate-l-avion\propre" meta [IsParameterQuery = true, Type = "Text", IsParameterQueryRequired = true]
+	lineageTag: 5ea24140-54f8-5b57-af1c-c632b68349fa
+
+	annotation PBI_ResultType = Text

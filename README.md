@@ -9,6 +9,7 @@ Chaque chiffre de mes vidéos de data analyse vient d'une source publique. Ce d�
 | [`012-jouets-de-noel`](012-jouets-de-noel) | Le pic de décembre | Insee, série 010770904 |
 | [`014-naissances-jour-de-l-an`](014-naissances-jour-de-l-an) | Le jour où il naît le moins de bébés | Insee Focus n° 360 |
 | [`016-femmes-en-informatique`](016-femmes-en-informatique) | Les femmes en informatique | NCES, Digest 2022, table 325.35 |
+| [`020-maman-j-ai-rate-l-avion`](020-maman-j-ai-rate-l-avion) | Maman, j'ai raté l'avion : pourquoi chaque Noël ? | API Wikimedia, FRED (CPIAUCSL), Box Office Mojo |
 
 ## Comment refaire le calcul
 
@@ -18,7 +19,7 @@ Python 3.10 ou plus. Depuis le dossier d'une vidéo :
 python <script>.py
 ```
 
-Le script lit `brut/<date>/` (les fichiers d'origine, datés du jour où je les ai lus) et écrit `resultats.json`. La 014 a besoin d'`openpyxl` (`pip install openpyxl`) ; les autres n'utilisent que la bibliothèque standard.
+Le script lit `brut/<date>/` (les fichiers d'origine, datés du jour où je les ai lus) et écrit `resultats.json`. La 014 a besoin d'`openpyxl` (`pip install openpyxl`) et la 020 de `pandas` ; les autres n'utilisent que la bibliothèque standard.
 
 ## Sources et licences
 
@@ -28,5 +29,6 @@ Les fichiers de `brut/` appartiennent à leurs producteurs. Je les garde ici pou
 - **ONU DESA, International Migrant Stock 2024** : licence CC BY 3.0 IGO.
 - **Insee** : Licence Ouverte / Etalab 2.0.
 - **NCES** (ministère de l'Éducation des États-Unis) : domaine public.
+- **Wikimedia** (vues des pages) : CC0. **FRED** (CPIAUCSL) : données publiques.
 
 Les scripts sont sous licence MIT.

@@ -1,0 +1,42 @@
+table 'Recettes'
+	lineageTag: b2bb698c-11cd-595e-a137-3b53851452a9
+
+	measure 'Recettes en dollars de 2024' = CALCULATE ( SUM ( Recettes[dollars_2024] ), Recettes[poste] = "recettes mondiales" )
+		formatString: #,0 $
+		lineageTag: 54fda7fe-c838-56a8-8721-7cd0d2a37996
+
+	column poste
+		dataType: string
+		lineageTag: f48a8158-94a4-58e9-8a5d-c4d94badcf9b
+		summarizeBy: none
+		sourceColumn: poste
+
+		annotation SummarizationSetBy = Automatic
+
+	column dollars_1990
+		dataType: int64
+		lineageTag: 40144e2e-cb98-5405-b3a4-acadd61cd778
+		summarizeBy: sum
+		sourceColumn: dollars_1990
+
+		annotation SummarizationSetBy = Automatic
+
+	column dollars_2024
+		dataType: double
+		lineageTag: 20f30e31-5a4b-5140-b9d2-3afad6756dd1
+		summarizeBy: sum
+		sourceColumn: dollars_2024
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Recettes' = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\recettes_en_dollars_2024.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Headers, {{"poste", type text}, {"dollars_1990", Int64.Type}, {"dollars_2024", type number}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
