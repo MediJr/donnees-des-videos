@@ -1,0 +1,99 @@
+table 'Vues'
+	lineageTag: 74ff3851-ae45-5607-98a1-21a334f9aaf4
+
+	measure 'Décembre contre juillet (anglais, 2024)' = VAR d = CALCULATE ( SUM ( Vues[vues_decembre] ), Vues[langue] = "en", Vues[annee] = 2024 ) VAR j = CALCULATE ( SUM ( Vues[vues_juillet] ), Vues[langue] = "en", Vues[annee] = 2024 ) RETURN "× " & FORMAT ( DIVIDE ( d, j ), "0" )
+		lineageTag: 4821c9bf-c470-5e0d-9508-9ea8b1716b16
+
+	measure 'Part de décembre (fourchette, anglais)' = VAR mn = CALCULATE ( MIN ( Vues[part_decembre_pct] ), Vues[langue] = "en" ) VAR mx = CALCULATE ( MAX ( Vues[part_decembre_pct] ), Vues[langue] = "en" ) RETURN FORMAT ( ROUNDDOWN ( mn, 0 ), "0" ) & " à " & FORMAT ( ROUND ( mx, 0 ), "0" ) & " %"
+		lineageTag: 06384a7b-2ee7-519c-9057-c6362e6355c0
+
+	measure 'Pic le 25 décembre (anglais)' = VAR n = CALCULATE ( COUNTROWS ( Vues ), Vues[langue] = "en" ) VAR k = CALCULATE ( COUNTROWS ( Vues ), Vues[langue] = "en", MONTH ( Vues[jour_du_pic] ) = 12, DAY ( Vues[jour_du_pic] ) = 25 ) RETURN k & " ans sur " & n
+		lineageTag: 23965383-3700-5713-a79c-a9f9d2fede75
+
+	measure 'Part de décembre' = AVERAGE ( Vues[part_decembre_pct] ) / 100
+		formatString: 0.0%
+		lineageTag: b1fb73b0-9cc1-507f-9701-6e0260e667fd
+
+	measure 'Vues en décembre (anglais)' = CALCULATE ( SUM ( Vues[vues_decembre] ), Vues[langue] = "en" )
+		formatString: #,0
+		lineageTag: 378ca6bc-bd73-5e74-a3af-2e55e30d35ca
+
+	measure 'Vues en juillet (anglais)' = CALCULATE ( SUM ( Vues[vues_juillet] ), Vues[langue] = "en" )
+		formatString: #,0
+		lineageTag: 3fef22e6-1813-510c-b7f8-c4f44e3f8b89
+
+	column annee
+		dataType: int64
+		lineageTag: 64e1f433-13cf-55cb-84d0-fbf686cb6022
+		summarizeBy: none
+		sourceColumn: annee
+
+		annotation SummarizationSetBy = Automatic
+
+	column langue
+		dataType: string
+		lineageTag: 141f750a-2b0c-51a9-af49-0d8c1f00ba6b
+		summarizeBy: none
+		sourceColumn: langue
+
+		annotation SummarizationSetBy = Automatic
+
+	column vues_annee
+		dataType: int64
+		lineageTag: d2b8e128-b28f-5120-b803-4dee8a59e21a
+		summarizeBy: sum
+		sourceColumn: vues_annee
+
+		annotation SummarizationSetBy = Automatic
+
+	column vues_decembre
+		dataType: int64
+		lineageTag: 0dcb08bf-73a2-5bf4-b965-41f47925dca7
+		summarizeBy: sum
+		sourceColumn: vues_decembre
+
+		annotation SummarizationSetBy = Automatic
+
+	column vues_juillet
+		dataType: int64
+		lineageTag: cdee9111-dba1-50ce-add0-8543f6efd6b7
+		summarizeBy: sum
+		sourceColumn: vues_juillet
+
+		annotation SummarizationSetBy = Automatic
+
+	column part_decembre_pct
+		dataType: double
+		lineageTag: e6c1e440-5f56-5f47-81aa-780decad7d19
+		summarizeBy: sum
+		sourceColumn: part_decembre_pct
+
+		annotation SummarizationSetBy = Automatic
+
+	column jour_du_pic
+		dataType: dateTime
+		lineageTag: 921e584d-f8de-5d4c-9c6d-b691f70b503d
+		summarizeBy: none
+		sourceColumn: jour_du_pic
+
+		annotation SummarizationSetBy = Automatic
+
+	column vues_du_pic
+		dataType: int64
+		lineageTag: 5547e9f9-841a-5d5c-8bea-37989915614c
+		summarizeBy: sum
+		sourceColumn: vues_du_pic
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Vues' = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\vues_par_annee.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Headers, {{"annee", Int64.Type}, {"langue", type text}, {"vues_annee", Int64.Type}, {"vues_decembre", Int64.Type}, {"vues_juillet", Int64.Type}, {"part_decembre_pct", type number}, {"jour_du_pic", type date}, {"vues_du_pic", Int64.Type}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

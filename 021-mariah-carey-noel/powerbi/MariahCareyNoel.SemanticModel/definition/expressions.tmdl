@@ -1,0 +1,4 @@
+expression DataFolder = "C:\chemin\vers\021-mariah-carey-noel\propre" meta [IsParameterQuery = true, Type = "Text", IsParameterQueryRequired = true]
+	lineageTag: fc9be803-b485-5a84-81ca-4ddf23d8946f
+
+	annotation PBI_ResultType = Text

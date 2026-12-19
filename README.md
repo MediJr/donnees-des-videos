@@ -10,6 +10,7 @@ Chaque chiffre de mes vidéos de data analyse vient d'une source publique. Ce d�
 | [`014-naissances-jour-de-l-an`](014-naissances-jour-de-l-an) | Le jour où il naît le moins de bébés | Insee Focus n° 360 |
 | [`016-femmes-en-informatique`](016-femmes-en-informatique) | Les femmes en informatique | NCES, Digest 2022, table 325.35 |
 | [`020-maman-j-ai-rate-l-avion`](020-maman-j-ai-rate-l-avion) | Maman, j'ai raté l'avion : pourquoi chaque Noël ? | API Wikimedia, FRED (CPIAUCSL), Box Office Mojo |
+| [`021-mariah-carey-noel`](021-mariah-carey-noel) | Mariah Carey : la chanson qui revient chaque Noël | API Wikimedia |
 
 ## Comment refaire le calcul
 
@@ -19,7 +20,7 @@ Python 3.10 ou plus. Depuis le dossier d'une vidéo :
 python <script>.py
 ```
 
-Le script lit `brut/<date>/` (les fichiers d'origine, datés du jour où je les ai lus) et écrit `resultats.json`. La 014 a besoin d'`openpyxl` (`pip install openpyxl`) et la 020 de `pandas` ; les autres n'utilisent que la bibliothèque standard.
+Le script lit `brut/<date>/` (les fichiers d'origine, datés du jour où je les ai lus) et écrit `resultats.json`. La 014 a besoin d'`openpyxl` (`pip install openpyxl`) et les 020 et 021 de `pandas` ; les autres n'utilisent que la bibliothèque standard.
 
 ## Sources et licences
 
